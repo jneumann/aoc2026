@@ -20,15 +20,15 @@
     {
       "part1": {
         "solved": false,
-        "result": null,
+        "result": "3604",
         "attempts": [],
-        "time": null
+        "time": 0.927239
       },
       "part2": {
         "solved": false,
-        "result": null,
+        "result": "5965",
         "attempts": [],
-        "time": null
+        "time": 0.662357
       }
     },
     {
