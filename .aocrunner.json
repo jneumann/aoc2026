@@ -62,15 +62,15 @@
     {
       "part1": {
         "solved": false,
-        "result": null,
+        "result": "14845",
         "attempts": [],
-        "time": null
+        "time": 0.115144
       },
       "part2": {
         "solved": false,
-        "result": null,
+        "result": "42224328",
         "attempts": [],
-        "time": null
+        "time": 23.841771
       }
     },
     {
