@@ -76,15 +76,15 @@
     {
       "part1": {
         "solved": false,
-        "result": null,
+        "result": "1365",
         "attempts": [],
-        "time": null
+        "time": 8.423395
       },
       "part2": {
         "solved": false,
-        "result": null,
+        "result": "35,51",
         "attempts": [],
-        "time": null
+        "time": 6.286445
       }
     },
     {
