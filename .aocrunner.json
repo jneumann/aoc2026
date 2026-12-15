@@ -118,15 +118,15 @@
     {
       "part1": {
         "solved": false,
-        "result": null,
+        "result": "8072985006",
         "attempts": [],
-        "time": null
+        "time": 49.312263
       },
       "part2": {
         "solved": false,
-        "result": null,
+        "result": "8701547557",
         "attempts": [],
-        "time": null
+        "time": 94.50763
       }
     },
     {
